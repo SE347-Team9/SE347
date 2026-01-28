@@ -1,0 +1,410 @@
+/* ============================================
+   VIEW ACCOUNT PAGE - Admin
+   ============================================ */
+.view-account-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 0;
+}
+
+.view-account-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+.view-account__header {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.view-account__header-icon {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.view-account__header-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.view-account__header-content {
+  flex: 1;
+}
+
+.view-account__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.view-account__subtitle {
+  font-size: 14px;
+  color: #718096;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ============================================
+   CONTENT CARD
+   ============================================ */
+.view-account__content {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.view-account__card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.view-account__card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 24px 0;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #e2e8f0;
+  letter-spacing: -0.3px;
+}
+
+/* ============================================
+   INFO GRID
+   ============================================ */
+.view-account__info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px;
+}
+
+.view-account__info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.view-account__info-item--full {
+  grid-column: 1 / -1;
+}
+
+.view-account__info-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f4c81;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.view-account__info-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a202c;
+  line-height: 1.5;
+}
+
+.view-account__code {
+  display: inline-block;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  color: #15803d;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  border: 1px solid #bbf7d0;
+  width: fit-content;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.view-account__role {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  width: fit-content;
+  text-transform: capitalize;
+}
+
+.view-account__role.admin {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.view-account__role.staff {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+}
+
+.view-account__role.agency {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+
+.view-account__status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  width: fit-content;
+  text-transform: capitalize;
+}
+
+.view-account__status.active {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.view-account__status.inactive {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+/* ============================================
+   AGENCY CARD SECTION
+   ============================================ */
+.view-account__card--agency {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+  border: 1px solid #d1fae5;
+}
+
+.view-account__card-title--agency {
+  color: #059669;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom-color: #a7f3d0;
+}
+
+.view-account__agency-type {
+  display: inline-block;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  width: fit-content;
+}
+
+.view-account__debt-limit {
+  font-weight: 700;
+  color: #059669;
+  font-size: 18px;
+}
+
+/* ============================================
+   FOOTER ACTIONS
+   ============================================ */
+.view-account__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+.view-account__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  text-decoration: none;
+  border: none;
+}
+
+.view-account__btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.view-account__btn--secondary {
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  color: #4b5563;
+  border: 1px solid #d1d5db;
+}
+
+.view-account__btn--secondary:hover {
+  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(75, 85, 99, 0.2);
+}
+
+.view-account__btn--primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border: none;
+}
+
+.view-account__btn--primary:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+  .view-account-page {
+    padding: 40px 16px;
+  }
+
+  .view-account-container {
+    max-width: 100%;
+  }
+
+  .view-account__header {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+
+  .view-account__title {
+    font-size: 22px;
+  }
+
+  .view-account__info-grid {
+    grid-template-columns: 1fr;
+    gap: 20px 16px;
+  }
+
+  .view-account__info-item--full {
+    grid-column: 1;
+  }
+
+  .view-account__card {
+    padding: 24px;
+  }
+
+  .view-account__card-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .view-account__footer {
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 0 0 0;
+    margin-top: 20px;
+  }
+
+  .view-account__btn {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .view-account-page {
+    padding: 32px 12px;
+  }
+
+  .view-account__card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .view-account__header {
+    padding: 16px;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .view-account__header-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .view-account__header-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .view-account__title {
+    font-size: 18px;
+  }
+
+  .view-account__subtitle {
+    font-size: 12px;
+  }
+
+  .view-account__info-grid {
+    gap: 16px 12px;
+  }
+
+  .view-account__info-label {
+    font-size: 11px;
+  }
+
+  .view-account__info-value {
+    font-size: 14px;
+  }
+
+  .view-account__card-title {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .view-account__footer {
+    padding: 16px 0 0 0;
+    margin-top: 16px;
+  }
+
+  .view-account__btn {
+    padding: 10px 12px;
+    font-size: 13px;
+    min-height: 40px;
+    gap: 6px;
+  }
+
+  .view-account__back-button {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+}

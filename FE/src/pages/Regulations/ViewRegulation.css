@@ -1,0 +1,334 @@
+/* ============================================
+   VIEW REGULATION PAGE - Admin
+   ============================================ */
+.view-regulation-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 60px 20px;
+}
+
+.view-regulation-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+.view-regulation__header {
+  background: white;
+  border-radius: 16px;
+  padding: 32px 40px;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border: 1px solid #e0f0ff;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+}
+
+.view-regulation__header-icon {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.view-regulation__header-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.view-regulation__header-content {
+  flex: 1;
+}
+
+.view-regulation__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.view-regulation__subtitle {
+  font-size: 14px;
+  color: #718096;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ============================================
+   CONTENT CARD
+   ============================================ */
+.view-regulation__content {
+  margin-bottom: 32px;
+}
+
+.view-regulation__card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  border: 1px solid #e0f0ff;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+}
+
+.view-regulation__card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 28px 0;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e0f0ff;
+  letter-spacing: -0.3px;
+}
+
+/* ============================================
+   INFO GRID
+   ============================================ */
+.view-regulation__info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 32px;
+}
+
+.view-regulation__info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.view-regulation__info-item--full {
+  grid-column: 1 / -1;
+}
+
+.view-regulation__info-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f4c81;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.view-regulation__info-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a202c;
+  line-height: 1.5;
+}
+
+.view-regulation__code {
+  display: inline-block;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  color: #1e40af;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  border: 1px solid #93c5fd;
+  width: fit-content;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.view-regulation__value {
+  color: #059669;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.view-regulation__notes {
+  background: linear-gradient(135deg, #f0f4f8 0%, #f8fafc 100%);
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  line-height: 1.6;
+}
+
+/* ============================================
+   FOOTER ACTIONS
+   ============================================ */
+.view-regulation__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 28px 0 0 0;
+  margin-top: 28px;
+  border-top: 2px solid #f1f5f9;
+}
+
+.view-regulation__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  text-decoration: none;
+  border: none;
+}
+
+.view-regulation__btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.view-regulation__btn--secondary {
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  color: #4b5563;
+  border: 1px solid #d1d5db;
+}
+
+.view-regulation__btn--secondary:hover {
+  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(75, 85, 99, 0.2);
+}
+
+.view-regulation__btn--primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border: none;
+}
+
+.view-regulation__btn--primary:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+  .view-regulation-page {
+    padding: 40px 16px;
+  }
+
+  .view-regulation-container {
+    max-width: 100%;
+  }
+
+  .view-regulation__header {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+
+  .view-regulation__title {
+    font-size: 22px;
+  }
+
+  .view-regulation__info-grid {
+    grid-template-columns: 1fr;
+    gap: 20px 16px;
+  }
+
+  .view-regulation__info-item--full {
+    grid-column: 1;
+  }
+
+  .view-regulation__card {
+    padding: 24px;
+  }
+
+  .view-regulation__card-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .view-regulation__footer {
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 0 0 0;
+    margin-top: 20px;
+  }
+
+  .view-regulation__btn {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .view-regulation-page {
+    padding: 32px 12px;
+  }
+
+  .view-regulation__card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .view-regulation__header {
+    padding: 16px;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .view-regulation__header-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .view-regulation__header-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .view-regulation__title {
+    font-size: 18px;
+  }
+
+  .view-regulation__subtitle {
+    font-size: 12px;
+  }
+
+  .view-regulation__info-grid {
+    gap: 16px 12px;
+  }
+
+  .view-regulation__info-label {
+    font-size: 11px;
+  }
+
+  .view-regulation__info-value {
+    font-size: 14px;
+  }
+
+  .view-regulation__card-title {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .view-regulation__footer {
+    padding: 16px 0 0 0;
+    margin-top: 16px;
+  }
+
+  .view-regulation__btn {
+    padding: 10px 12px;
+    font-size: 13px;
+    min-height: 40px;
+    gap: 6px;
+  }
+
+  .view-regulation__back-button {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+}
